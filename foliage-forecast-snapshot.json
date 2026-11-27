@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.26-seasonal",
-  "generatedAt": "2026-11-26T16:24:50Z",
+  "version": "2026.11.27-seasonal",
+  "generatedAt": "2026-11-27T16:09:39Z",
   "seasonalWindow": "July 1 - November 30",
   "stationsCount": 106,
   "stations": [
@@ -11,14 +11,14 @@
       "lat": 44.47,
       "lon": -72.68,
       "elevFt": 1550,
-      "peakDoyBase": 282,
+      "peakDoyBase": 281,
       "weather": {
-        "nightLowF": 31,
-        "dayHighF": 42,
+        "nightLowF": 30,
+        "dayHighF": 41,
         "diurnalSwingF": 11,
         "sunnyPct": 58,
-        "moistureIdx": 1.01,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 42\u00b0F (\u0394T 11\u00b0F) \u00b7 58% Sun"
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 30\u00b0F / Day 41\u00b0F (\u0394T 11\u00b0F) \u00b7 58% Sun"
       }
     },
     {
@@ -30,12 +30,12 @@
       "elevFt": 2100,
       "peakDoyBase": 278,
       "weather": {
-        "nightLowF": 28,
-        "dayHighF": 39,
-        "diurnalSwingF": 11,
-        "sunnyPct": 67,
-        "moistureIdx": 1.07,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 39\u00b0F (\u0394T 11\u00b0F) \u00b7 67% Sun"
+        "nightLowF": 27,
+        "dayHighF": 40,
+        "diurnalSwingF": 13,
+        "sunnyPct": 60,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 27\u00b0F / Day 40\u00b0F (\u0394T 13\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -47,12 +47,12 @@
       "elevFt": 650,
       "peakDoyBase": 284,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 41,
+        "nightLowF": 30,
+        "dayHighF": 42,
         "diurnalSwingF": 12,
-        "sunnyPct": 66,
+        "sunnyPct": 62,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 41\u00b0F (\u0394T 12\u00b0F) \u00b7 66% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 30\u00b0F / Day 42\u00b0F (\u0394T 12\u00b0F) \u00b7 62% Sun"
       }
     },
     {
@@ -62,14 +62,14 @@
       "lat": 44.28,
       "lon": -73.98,
       "elevFt": 1950,
-      "peakDoyBase": 277,
+      "peakDoyBase": 276,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 39,
-        "diurnalSwingF": 10,
-        "sunnyPct": 57,
+        "nightLowF": 28,
+        "dayHighF": 40,
+        "diurnalSwingF": 12,
+        "sunnyPct": 58,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 39\u00b0F (\u0394T 10\u00b0F) \u00b7 57% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 40\u00b0F (\u0394T 12\u00b0F) \u00b7 58% Sun"
       }
     },
     {
@@ -84,9 +84,9 @@
         "nightLowF": 33,
         "dayHighF": 46,
         "diurnalSwingF": 13,
-        "sunnyPct": 65,
-        "moistureIdx": 0.82,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 46\u00b0F (\u0394T 13\u00b0F) \u00b7 65% Sun"
+        "sunnyPct": 58,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 46\u00b0F (\u0394T 13\u00b0F) \u00b7 58% Sun"
       }
     },
     {
@@ -98,12 +98,12 @@
       "elevFt": 1650,
       "peakDoyBase": 291,
       "weather": {
-        "nightLowF": 32,
-        "dayHighF": 45,
+        "nightLowF": 33,
+        "dayHighF": 46,
         "diurnalSwingF": 13,
-        "sunnyPct": 61,
+        "sunnyPct": 60,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 32\u00b0F / Day 45\u00b0F (\u0394T 13\u00b0F) \u00b7 61% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 46\u00b0F (\u0394T 13\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -130,14 +130,14 @@
       "lat": 35.61,
       "lon": -83.48,
       "elevFt": 3200,
-      "peakDoyBase": 298,
+      "peakDoyBase": 299,
       "weather": {
-        "nightLowF": 30,
-        "dayHighF": 45,
-        "diurnalSwingF": 15,
-        "sunnyPct": 70,
+        "nightLowF": 33,
+        "dayHighF": 46,
+        "diurnalSwingF": 13,
+        "sunnyPct": 64,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 30\u00b0F / Day 45\u00b0F (\u0394T 15\u00b0F) \u00b7 70% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 46\u00b0F (\u0394T 13\u00b0F) \u00b7 64% Sun"
       }
     },
     {
@@ -147,14 +147,14 @@
       "lat": 46.75,
       "lon": -89.78,
       "elevFt": 1350,
-      "peakDoyBase": 277,
+      "peakDoyBase": 276,
       "weather": {
-        "nightLowF": 31,
-        "dayHighF": 39,
-        "diurnalSwingF": 8,
-        "sunnyPct": 52,
-        "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 39\u00b0F (\u0394T 8\u00b0F) \u00b7 52% Sun"
+        "nightLowF": 30,
+        "dayHighF": 37,
+        "diurnalSwingF": 7,
+        "sunnyPct": 70,
+        "moistureIdx": 0.77,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 30\u00b0F / Day 37\u00b0F (\u0394T 7\u00b0F) \u00b7 70% Sun"
       }
     },
     {
@@ -167,11 +167,11 @@
       "peakDoyBase": 270,
       "weather": {
         "nightLowF": 28,
-        "dayHighF": 37,
-        "diurnalSwingF": 9,
-        "sunnyPct": 53,
-        "moistureIdx": 0.53,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 37\u00b0F (\u0394T 9\u00b0F) \u00b7 53% Sun"
+        "dayHighF": 36,
+        "diurnalSwingF": 8,
+        "sunnyPct": 75,
+        "moistureIdx": -0.09,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 36\u00b0F (\u0394T 8\u00b0F) \u00b7 75% Sun"
       }
     },
     {
@@ -184,11 +184,11 @@
       "peakDoyBase": 287,
       "weather": {
         "nightLowF": 35,
-        "dayHighF": 44,
-        "diurnalSwingF": 9,
-        "sunnyPct": 63,
-        "moistureIdx": 0.56,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 44\u00b0F (\u0394T 9\u00b0F) \u00b7 63% Sun"
+        "dayHighF": 43,
+        "diurnalSwingF": 8,
+        "sunnyPct": 67,
+        "moistureIdx": 0.35,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 43\u00b0F (\u0394T 8\u00b0F) \u00b7 67% Sun"
       }
     },
     {
@@ -198,14 +198,14 @@
       "lat": 39.43,
       "lon": -82.53,
       "elevFt": 980,
-      "peakDoyBase": 297,
+      "peakDoyBase": 296,
       "weather": {
-        "nightLowF": 40,
-        "dayHighF": 53,
-        "diurnalSwingF": 13,
+        "nightLowF": 39,
+        "dayHighF": 54,
+        "diurnalSwingF": 15,
         "sunnyPct": 63,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 40\u00b0F / Day 53\u00b0F (\u0394T 13\u00b0F) \u00b7 63% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 54\u00b0F (\u0394T 15\u00b0F) \u00b7 63% Sun"
       }
     },
     {
@@ -217,12 +217,12 @@
       "elevFt": 1450,
       "peakDoyBase": 308,
       "weather": {
-        "nightLowF": 43,
-        "dayHighF": 59,
+        "nightLowF": 45,
+        "dayHighF": 61,
         "diurnalSwingF": 16,
-        "sunnyPct": 67,
+        "sunnyPct": 72,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 59\u00b0F (\u0394T 16\u00b0F) \u00b7 67% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 61\u00b0F (\u0394T 16\u00b0F) \u00b7 72% Sun"
       }
     },
     {
@@ -232,14 +232,14 @@
       "lat": 32.68,
       "lon": -94.12,
       "elevFt": 180,
-      "peakDoyBase": 323,
+      "peakDoyBase": 324,
       "weather": {
-        "nightLowF": 47,
-        "dayHighF": 68,
-        "diurnalSwingF": 21,
-        "sunnyPct": 82,
-        "moistureIdx": 1.01,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 47\u00b0F / Day 68\u00b0F (\u0394T 21\u00b0F) \u00b7 82% Sun"
+        "nightLowF": 51,
+        "dayHighF": 71,
+        "diurnalSwingF": 20,
+        "sunnyPct": 89,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 51\u00b0F / Day 71\u00b0F (\u0394T 20\u00b0F) \u00b7 89% Sun"
       }
     },
     {
@@ -249,14 +249,14 @@
       "lat": 29.81,
       "lon": -99.57,
       "elevFt": 1900,
-      "peakDoyBase": 321,
+      "peakDoyBase": 322,
       "weather": {
-        "nightLowF": 46,
-        "dayHighF": 65,
-        "diurnalSwingF": 19,
-        "sunnyPct": 85,
-        "moistureIdx": -0.07,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 46\u00b0F / Day 65\u00b0F (\u0394T 19\u00b0F) \u00b7 85% Sun"
+        "nightLowF": 51,
+        "dayHighF": 67,
+        "diurnalSwingF": 16,
+        "sunnyPct": 80,
+        "moistureIdx": 0.61,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 51\u00b0F / Day 67\u00b0F (\u0394T 16\u00b0F) \u00b7 80% Sun"
       }
     },
     {
@@ -266,14 +266,14 @@
       "lat": 39.07,
       "lon": -106.94,
       "elevFt": 9500,
-      "peakDoyBase": 262,
+      "peakDoyBase": 263,
       "weather": {
-        "nightLowF": 6,
+        "nightLowF": 9,
         "dayHighF": 27,
-        "diurnalSwingF": 21,
-        "sunnyPct": 85,
-        "moistureIdx": 0.99,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 6\u00b0F / Day 27\u00b0F (\u0394T 21\u00b0F) \u00b7 85% Sun"
+        "diurnalSwingF": 18,
+        "sunnyPct": 86,
+        "moistureIdx": 1.0,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 9\u00b0F / Day 27\u00b0F (\u0394T 18\u00b0F) \u00b7 86% Sun"
       }
     },
     {
@@ -288,9 +288,9 @@
         "nightLowF": 17,
         "dayHighF": 29,
         "diurnalSwingF": 12,
-        "sunnyPct": 72,
+        "sunnyPct": 75,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 17\u00b0F / Day 29\u00b0F (\u0394T 12\u00b0F) \u00b7 72% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 17\u00b0F / Day 29\u00b0F (\u0394T 12\u00b0F) \u00b7 75% Sun"
       }
     },
     {
@@ -302,12 +302,12 @@
       "elevFt": 4200,
       "peakDoyBase": 282,
       "weather": {
-        "nightLowF": 25,
+        "nightLowF": 26,
         "dayHighF": 36,
-        "diurnalSwingF": 11,
-        "sunnyPct": 56,
-        "moistureIdx": 1.0,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 25\u00b0F / Day 36\u00b0F (\u0394T 11\u00b0F) \u00b7 56% Sun"
+        "diurnalSwingF": 10,
+        "sunnyPct": 49,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 36\u00b0F (\u0394T 10\u00b0F) \u00b7 49% Sun"
       }
     },
     {
@@ -320,11 +320,11 @@
       "peakDoyBase": 281,
       "weather": {
         "nightLowF": 26,
-        "dayHighF": 35,
-        "diurnalSwingF": 9,
-        "sunnyPct": 47,
+        "dayHighF": 34,
+        "diurnalSwingF": 8,
+        "sunnyPct": 49,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 35\u00b0F (\u0394T 9\u00b0F) \u00b7 47% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 34\u00b0F (\u0394T 8\u00b0F) \u00b7 49% Sun"
       }
     },
     {
@@ -336,12 +336,12 @@
       "elevFt": 950,
       "peakDoyBase": 298,
       "weather": {
-        "nightLowF": 39,
-        "dayHighF": 46,
-        "diurnalSwingF": 7,
-        "sunnyPct": 25,
+        "nightLowF": 38,
+        "dayHighF": 43,
+        "diurnalSwingF": 5,
+        "sunnyPct": 28,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 46\u00b0F (\u0394T 7\u00b0F) \u00b7 25% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 38\u00b0F / Day 43\u00b0F (\u0394T 5\u00b0F) \u00b7 28% Sun"
       }
     },
     {
@@ -353,12 +353,12 @@
       "elevFt": 8100,
       "peakDoyBase": 285,
       "weather": {
-        "nightLowF": 27,
-        "dayHighF": 40,
+        "nightLowF": 26,
+        "dayHighF": 39,
         "diurnalSwingF": 13,
-        "sunnyPct": 76,
+        "sunnyPct": 79,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 27\u00b0F / Day 40\u00b0F (\u0394T 13\u00b0F) \u00b7 76% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 39\u00b0F (\u0394T 13\u00b0F) \u00b7 79% Sun"
       }
     },
     {
@@ -370,12 +370,12 @@
       "elevFt": 380,
       "peakDoyBase": 297,
       "weather": {
-        "nightLowF": 41,
+        "nightLowF": 42,
         "dayHighF": 52,
-        "diurnalSwingF": 11,
-        "sunnyPct": 68,
+        "diurnalSwingF": 10,
+        "sunnyPct": 62,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 52\u00b0F (\u0394T 11\u00b0F) \u00b7 68% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 52\u00b0F (\u0394T 10\u00b0F) \u00b7 62% Sun"
       }
     },
     {
@@ -387,12 +387,12 @@
       "elevFt": 2150,
       "peakDoyBase": 286,
       "weather": {
-        "nightLowF": 28,
-        "dayHighF": 41,
+        "nightLowF": 29,
+        "dayHighF": 42,
         "diurnalSwingF": 13,
-        "sunnyPct": 64,
+        "sunnyPct": 56,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 41\u00b0F (\u0394T 13\u00b0F) \u00b7 64% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 42\u00b0F (\u0394T 13\u00b0F) \u00b7 56% Sun"
       }
     },
     {
@@ -404,12 +404,12 @@
       "elevFt": 3700,
       "peakDoyBase": 284,
       "weather": {
-        "nightLowF": 33,
-        "dayHighF": 44,
-        "diurnalSwingF": 11,
-        "sunnyPct": 60,
+        "nightLowF": 31,
+        "dayHighF": 46,
+        "diurnalSwingF": 15,
+        "sunnyPct": 67,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 44\u00b0F (\u0394T 11\u00b0F) \u00b7 60% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 46\u00b0F (\u0394T 15\u00b0F) \u00b7 67% Sun"
       }
     },
     {
@@ -422,11 +422,11 @@
       "peakDoyBase": 288,
       "weather": {
         "nightLowF": 36,
-        "dayHighF": 46,
-        "diurnalSwingF": 10,
-        "sunnyPct": 55,
-        "moistureIdx": 0.38,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 36\u00b0F / Day 46\u00b0F (\u0394T 10\u00b0F) \u00b7 55% Sun"
+        "dayHighF": 44,
+        "diurnalSwingF": 8,
+        "sunnyPct": 65,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 36\u00b0F / Day 44\u00b0F (\u0394T 8\u00b0F) \u00b7 65% Sun"
       }
     },
     {
@@ -439,11 +439,11 @@
       "peakDoyBase": 299,
       "weather": {
         "nightLowF": 41,
-        "dayHighF": 52,
-        "diurnalSwingF": 11,
-        "sunnyPct": 59,
+        "dayHighF": 54,
+        "diurnalSwingF": 13,
+        "sunnyPct": 54,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 52\u00b0F (\u0394T 11\u00b0F) \u00b7 59% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 54\u00b0F (\u0394T 13\u00b0F) \u00b7 54% Sun"
       }
     },
     {
@@ -453,14 +453,14 @@
       "lat": 34.62,
       "lon": -84.19,
       "elevFt": 2400,
-      "peakDoyBase": 307,
+      "peakDoyBase": 308,
       "weather": {
-        "nightLowF": 38,
-        "dayHighF": 51,
-        "diurnalSwingF": 13,
-        "sunnyPct": 61,
+        "nightLowF": 40,
+        "dayHighF": 54,
+        "diurnalSwingF": 14,
+        "sunnyPct": 66,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 38\u00b0F / Day 51\u00b0F (\u0394T 13\u00b0F) \u00b7 61% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 40\u00b0F / Day 54\u00b0F (\u0394T 14\u00b0F) \u00b7 66% Sun"
       }
     },
     {
@@ -472,12 +472,12 @@
       "elevFt": 5200,
       "peakDoyBase": 272,
       "weather": {
-        "nightLowF": 27,
-        "dayHighF": 40,
+        "nightLowF": 26,
+        "dayHighF": 39,
         "diurnalSwingF": 13,
-        "sunnyPct": 74,
-        "moistureIdx": 0.12,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 27\u00b0F / Day 40\u00b0F (\u0394T 13\u00b0F) \u00b7 74% Sun"
+        "sunnyPct": 77,
+        "moistureIdx": 0.05,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 39\u00b0F (\u0394T 13\u00b0F) \u00b7 77% Sun"
       }
     },
     {
@@ -487,14 +487,14 @@
       "lat": 35.19,
       "lon": -111.65,
       "elevFt": 7100,
-      "peakDoyBase": 285,
+      "peakDoyBase": 286,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 46,
-        "diurnalSwingF": 17,
-        "sunnyPct": 75,
+        "nightLowF": 31,
+        "dayHighF": 45,
+        "diurnalSwingF": 14,
+        "sunnyPct": 71,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 46\u00b0F (\u0394T 17\u00b0F) \u00b7 75% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 45\u00b0F (\u0394T 14\u00b0F) \u00b7 71% Sun"
       }
     },
     {
@@ -507,11 +507,11 @@
       "peakDoyBase": 300,
       "weather": {
         "nightLowF": 39,
-        "dayHighF": 52,
-        "diurnalSwingF": 13,
-        "sunnyPct": 73,
+        "dayHighF": 54,
+        "diurnalSwingF": 15,
+        "sunnyPct": 78,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 52\u00b0F (\u0394T 13\u00b0F) \u00b7 73% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 54\u00b0F (\u0394T 15\u00b0F) \u00b7 78% Sun"
       }
     },
     {
@@ -521,14 +521,14 @@
       "lat": 43.79,
       "lon": -110.68,
       "elevFt": 6800,
-      "peakDoyBase": 264,
+      "peakDoyBase": 262,
       "weather": {
-        "nightLowF": 9,
-        "dayHighF": 30,
-        "diurnalSwingF": 21,
-        "sunnyPct": 69,
-        "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 9\u00b0F / Day 30\u00b0F (\u0394T 21\u00b0F) \u00b7 69% Sun"
+        "nightLowF": 4,
+        "dayHighF": 27,
+        "diurnalSwingF": 23,
+        "sunnyPct": 79,
+        "moistureIdx": 0.89,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 4\u00b0F / Day 27\u00b0F (\u0394T 23\u00b0F) \u00b7 79% Sun"
       }
     },
     {
@@ -540,12 +540,12 @@
       "elevFt": 2450,
       "peakDoyBase": 268,
       "weather": {
-        "nightLowF": 17,
-        "dayHighF": 28,
-        "diurnalSwingF": 11,
-        "sunnyPct": 63,
+        "nightLowF": 18,
+        "dayHighF": 27,
+        "diurnalSwingF": 9,
+        "sunnyPct": 60,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 17\u00b0F / Day 28\u00b0F (\u0394T 11\u00b0F) \u00b7 63% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 18\u00b0F / Day 27\u00b0F (\u0394T 9\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -560,9 +560,9 @@
         "nightLowF": 36,
         "dayHighF": 49,
         "diurnalSwingF": 13,
-        "sunnyPct": 56,
+        "sunnyPct": 68,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 36\u00b0F / Day 49\u00b0F (\u0394T 13\u00b0F) \u00b7 56% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 36\u00b0F / Day 49\u00b0F (\u0394T 13\u00b0F) \u00b7 68% Sun"
       }
     },
     {
@@ -575,11 +575,11 @@
       "peakDoyBase": 303,
       "weather": {
         "nightLowF": 41,
-        "dayHighF": 54,
-        "diurnalSwingF": 13,
-        "sunnyPct": 68,
+        "dayHighF": 55,
+        "diurnalSwingF": 14,
+        "sunnyPct": 66,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 54\u00b0F (\u0394T 13\u00b0F) \u00b7 68% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 55\u00b0F (\u0394T 14\u00b0F) \u00b7 66% Sun"
       }
     },
     {
@@ -594,9 +594,9 @@
         "nightLowF": 33,
         "dayHighF": 45,
         "diurnalSwingF": 12,
-        "sunnyPct": 62,
-        "moistureIdx": 1.19,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 45\u00b0F (\u0394T 12\u00b0F) \u00b7 62% Sun"
+        "sunnyPct": 55,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 45\u00b0F (\u0394T 12\u00b0F) \u00b7 55% Sun"
       }
     },
     {
@@ -606,14 +606,14 @@
       "lat": 36.09,
       "lon": -81.83,
       "elevFt": 4100,
-      "peakDoyBase": 289,
+      "peakDoyBase": 290,
       "weather": {
-        "nightLowF": 33,
-        "dayHighF": 45,
-        "diurnalSwingF": 12,
-        "sunnyPct": 60,
+        "nightLowF": 35,
+        "dayHighF": 48,
+        "diurnalSwingF": 13,
+        "sunnyPct": 65,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 45\u00b0F (\u0394T 12\u00b0F) \u00b7 60% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 48\u00b0F (\u0394T 13\u00b0F) \u00b7 65% Sun"
       }
     },
     {
@@ -625,12 +625,12 @@
       "elevFt": 110,
       "peakDoyBase": 318,
       "weather": {
-        "nightLowF": 50,
-        "dayHighF": 65,
-        "diurnalSwingF": 15,
-        "sunnyPct": 78,
+        "nightLowF": 51,
+        "dayHighF": 67,
+        "diurnalSwingF": 16,
+        "sunnyPct": 74,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 50\u00b0F / Day 65\u00b0F (\u0394T 15\u00b0F) \u00b7 78% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 51\u00b0F / Day 67\u00b0F (\u0394T 16\u00b0F) \u00b7 74% Sun"
       }
     },
     {
@@ -640,14 +640,14 @@
       "lat": 34.25,
       "lon": -87.35,
       "elevFt": 1150,
-      "peakDoyBase": 313,
+      "peakDoyBase": 314,
       "weather": {
-        "nightLowF": 45,
-        "dayHighF": 61,
+        "nightLowF": 47,
+        "dayHighF": 63,
         "diurnalSwingF": 16,
-        "sunnyPct": 69,
+        "sunnyPct": 64,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 61\u00b0F (\u0394T 16\u00b0F) \u00b7 69% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 47\u00b0F / Day 63\u00b0F (\u0394T 16\u00b0F) \u00b7 64% Sun"
       }
     },
     {
@@ -657,14 +657,14 @@
       "lat": 37.8,
       "lon": -83.62,
       "elevFt": 1320,
-      "peakDoyBase": 300,
+      "peakDoyBase": 301,
       "weather": {
-        "nightLowF": 42,
+        "nightLowF": 43,
         "dayHighF": 57,
-        "diurnalSwingF": 15,
-        "sunnyPct": 69,
+        "diurnalSwingF": 14,
+        "sunnyPct": 65,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 57\u00b0F (\u0394T 15\u00b0F) \u00b7 69% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 57\u00b0F (\u0394T 14\u00b0F) \u00b7 65% Sun"
       }
     },
     {
@@ -676,12 +676,12 @@
       "elevFt": 850,
       "peakDoyBase": 292,
       "weather": {
-        "nightLowF": 39,
+        "nightLowF": 38,
         "dayHighF": 51,
-        "diurnalSwingF": 12,
-        "sunnyPct": 65,
+        "diurnalSwingF": 13,
+        "sunnyPct": 66,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 51\u00b0F (\u0394T 12\u00b0F) \u00b7 65% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 38\u00b0F / Day 51\u00b0F (\u0394T 13\u00b0F) \u00b7 66% Sun"
       }
     },
     {
@@ -696,9 +696,9 @@
         "nightLowF": 43,
         "dayHighF": 57,
         "diurnalSwingF": 14,
-        "sunnyPct": 60,
+        "sunnyPct": 56,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 57\u00b0F (\u0394T 14\u00b0F) \u00b7 60% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 57\u00b0F (\u0394T 14\u00b0F) \u00b7 56% Sun"
       }
     },
     {
@@ -708,14 +708,14 @@
       "lat": 45.88,
       "lon": -89.62,
       "elevFt": 1620,
-      "peakDoyBase": 275,
+      "peakDoyBase": 274,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 40,
-        "diurnalSwingF": 11,
-        "sunnyPct": 57,
-        "moistureIdx": 0.76,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 40\u00b0F (\u0394T 11\u00b0F) \u00b7 57% Sun"
+        "nightLowF": 28,
+        "dayHighF": 37,
+        "diurnalSwingF": 9,
+        "sunnyPct": 74,
+        "moistureIdx": 0.31,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 37\u00b0F (\u0394T 9\u00b0F) \u00b7 74% Sun"
       }
     },
     {
@@ -728,11 +728,11 @@
       "peakDoyBase": 288,
       "weather": {
         "nightLowF": 34,
-        "dayHighF": 49,
-        "diurnalSwingF": 15,
-        "sunnyPct": 72,
+        "dayHighF": 47,
+        "diurnalSwingF": 13,
+        "sunnyPct": 68,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 34\u00b0F / Day 49\u00b0F (\u0394T 15\u00b0F) \u00b7 72% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 34\u00b0F / Day 47\u00b0F (\u0394T 13\u00b0F) \u00b7 68% Sun"
       }
     },
     {
@@ -744,12 +744,12 @@
       "elevFt": 1280,
       "peakDoyBase": 303,
       "weather": {
-        "nightLowF": 43,
-        "dayHighF": 58,
-        "diurnalSwingF": 15,
-        "sunnyPct": 54,
+        "nightLowF": 45,
+        "dayHighF": 59,
+        "diurnalSwingF": 14,
+        "sunnyPct": 60,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 58\u00b0F (\u0394T 15\u00b0F) \u00b7 54% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 59\u00b0F (\u0394T 14\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -759,14 +759,14 @@
       "lat": 34.69,
       "lon": -94.62,
       "elevFt": 2150,
-      "peakDoyBase": 309,
+      "peakDoyBase": 310,
       "weather": {
-        "nightLowF": 41,
-        "dayHighF": 61,
-        "diurnalSwingF": 20,
-        "sunnyPct": 71,
+        "nightLowF": 44,
+        "dayHighF": 63,
+        "diurnalSwingF": 19,
+        "sunnyPct": 78,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 61\u00b0F (\u0394T 20\u00b0F) \u00b7 71% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 44\u00b0F / Day 63\u00b0F (\u0394T 19\u00b0F) \u00b7 78% Sun"
       }
     },
     {
@@ -776,14 +776,14 @@
       "lat": 39.1,
       "lon": -96.56,
       "elevFt": 1180,
-      "peakDoyBase": 299,
+      "peakDoyBase": 300,
       "weather": {
-        "nightLowF": 39,
+        "nightLowF": 41,
         "dayHighF": 54,
-        "diurnalSwingF": 15,
-        "sunnyPct": 84,
-        "moistureIdx": 0.56,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 54\u00b0F (\u0394T 15\u00b0F) \u00b7 84% Sun"
+        "diurnalSwingF": 13,
+        "sunnyPct": 63,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 54\u00b0F (\u0394T 13\u00b0F) \u00b7 63% Sun"
       }
     },
     {
@@ -798,9 +798,9 @@
         "nightLowF": 35,
         "dayHighF": 50,
         "diurnalSwingF": 15,
-        "sunnyPct": 79,
-        "moistureIdx": -0.21,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 50\u00b0F (\u0394T 15\u00b0F) \u00b7 79% Sun"
+        "sunnyPct": 83,
+        "moistureIdx": -0.23,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 50\u00b0F (\u0394T 15\u00b0F) \u00b7 83% Sun"
       }
     },
     {
@@ -812,12 +812,12 @@
       "elevFt": 2150,
       "peakDoyBase": 266,
       "weather": {
-        "nightLowF": 24,
+        "nightLowF": 23,
         "dayHighF": 33,
-        "diurnalSwingF": 9,
-        "sunnyPct": 73,
-        "moistureIdx": -0.07,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 24\u00b0F / Day 33\u00b0F (\u0394T 9\u00b0F) \u00b7 73% Sun"
+        "diurnalSwingF": 10,
+        "sunnyPct": 69,
+        "moistureIdx": 0.01,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 23\u00b0F / Day 33\u00b0F (\u0394T 10\u00b0F) \u00b7 69% Sun"
       }
     },
     {
@@ -827,14 +827,14 @@
       "lat": 40.34,
       "lon": -105.68,
       "elevFt": 9450,
-      "peakDoyBase": 263,
+      "peakDoyBase": 262,
       "weather": {
-        "nightLowF": 15,
-        "dayHighF": 33,
-        "diurnalSwingF": 18,
-        "sunnyPct": 84,
-        "moistureIdx": 0.38,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 15\u00b0F / Day 33\u00b0F (\u0394T 18\u00b0F) \u00b7 84% Sun"
+        "nightLowF": 13,
+        "dayHighF": 32,
+        "diurnalSwingF": 19,
+        "sunnyPct": 83,
+        "moistureIdx": 0.54,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 13\u00b0F / Day 32\u00b0F (\u0394T 19\u00b0F) \u00b7 83% Sun"
       }
     },
     {
@@ -844,14 +844,14 @@
       "lat": 37.93,
       "lon": -107.81,
       "elevFt": 9300,
-      "peakDoyBase": 269,
+      "peakDoyBase": 270,
       "weather": {
-        "nightLowF": 18,
-        "dayHighF": 35,
-        "diurnalSwingF": 17,
-        "sunnyPct": 86,
-        "moistureIdx": 1.02,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 18\u00b0F / Day 35\u00b0F (\u0394T 17\u00b0F) \u00b7 86% Sun"
+        "nightLowF": 21,
+        "dayHighF": 36,
+        "diurnalSwingF": 15,
+        "sunnyPct": 81,
+        "moistureIdx": 0.84,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 21\u00b0F / Day 36\u00b0F (\u0394T 15\u00b0F) \u00b7 81% Sun"
       }
     },
     {
@@ -863,12 +863,12 @@
       "elevFt": 6200,
       "peakDoyBase": 293,
       "weather": {
-        "nightLowF": 34,
-        "dayHighF": 46,
-        "diurnalSwingF": 12,
-        "sunnyPct": 75,
+        "nightLowF": 35,
+        "dayHighF": 44,
+        "diurnalSwingF": 9,
+        "sunnyPct": 67,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 34\u00b0F / Day 46\u00b0F (\u0394T 12\u00b0F) \u00b7 75% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 44\u00b0F (\u0394T 9\u00b0F) \u00b7 67% Sun"
       }
     },
     {
@@ -878,14 +878,14 @@
       "lat": 46.62,
       "lon": -114.12,
       "elevFt": 4600,
-      "peakDoyBase": 283,
+      "peakDoyBase": 284,
       "weather": {
-        "nightLowF": 26,
-        "dayHighF": 38,
-        "diurnalSwingF": 12,
-        "sunnyPct": 65,
-        "moistureIdx": 0.81,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 38\u00b0F (\u0394T 12\u00b0F) \u00b7 65% Sun"
+        "nightLowF": 29,
+        "dayHighF": 39,
+        "diurnalSwingF": 10,
+        "sunnyPct": 75,
+        "moistureIdx": 0.33,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 39\u00b0F (\u0394T 10\u00b0F) \u00b7 75% Sun"
       }
     },
     {
@@ -897,12 +897,12 @@
       "elevFt": 6450,
       "peakDoyBase": 269,
       "weather": {
-        "nightLowF": 16,
+        "nightLowF": 14,
         "dayHighF": 34,
-        "diurnalSwingF": 18,
-        "sunnyPct": 75,
-        "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 16\u00b0F / Day 34\u00b0F (\u0394T 18\u00b0F) \u00b7 75% Sun"
+        "diurnalSwingF": 20,
+        "sunnyPct": 81,
+        "moistureIdx": 0.68,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 14\u00b0F / Day 34\u00b0F (\u0394T 20\u00b0F) \u00b7 81% Sun"
       }
     },
     {
@@ -912,14 +912,14 @@
       "lat": 46.85,
       "lon": -121.75,
       "elevFt": 3800,
-      "peakDoyBase": 274,
+      "peakDoyBase": 275,
       "weather": {
-        "nightLowF": -7,
+        "nightLowF": -5,
         "dayHighF": 3,
-        "diurnalSwingF": 10,
-        "sunnyPct": 45,
+        "diurnalSwingF": 8,
+        "sunnyPct": 41,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night -7\u00b0F / Day 3\u00b0F (\u0394T 10\u00b0F) \u00b7 45% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night -5\u00b0F / Day 3\u00b0F (\u0394T 8\u00b0F) \u00b7 41% Sun"
       }
     },
     {
@@ -931,12 +931,12 @@
       "elevFt": 4500,
       "peakDoyBase": 292,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 40,
-        "diurnalSwingF": 11,
-        "sunnyPct": 47,
+        "nightLowF": 28,
+        "dayHighF": 44,
+        "diurnalSwingF": 16,
+        "sunnyPct": 71,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 40\u00b0F (\u0394T 11\u00b0F) \u00b7 47% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 44\u00b0F (\u0394T 16\u00b0F) \u00b7 71% Sun"
       }
     },
     {
@@ -946,14 +946,14 @@
       "lat": 35.78,
       "lon": -105.82,
       "elevFt": 8800,
-      "peakDoyBase": 279,
+      "peakDoyBase": 280,
       "weather": {
-        "nightLowF": 24,
-        "dayHighF": 39,
-        "diurnalSwingF": 15,
-        "sunnyPct": 89,
-        "moistureIdx": 1.01,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 24\u00b0F / Day 39\u00b0F (\u0394T 15\u00b0F) \u00b7 89% Sun"
+        "nightLowF": 25,
+        "dayHighF": 38,
+        "diurnalSwingF": 13,
+        "sunnyPct": 81,
+        "moistureIdx": 0.93,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 25\u00b0F / Day 38\u00b0F (\u0394T 13\u00b0F) \u00b7 81% Sun"
       }
     },
     {
@@ -965,12 +965,12 @@
       "elevFt": 3650,
       "peakDoyBase": 265,
       "weather": {
-        "nightLowF": 13,
-        "dayHighF": 25,
-        "diurnalSwingF": 12,
-        "sunnyPct": 64,
+        "nightLowF": 11,
+        "dayHighF": 24,
+        "diurnalSwingF": 13,
+        "sunnyPct": 60,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 13\u00b0F / Day 25\u00b0F (\u0394T 12\u00b0F) \u00b7 64% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 11\u00b0F / Day 24\u00b0F (\u0394T 13\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -983,11 +983,11 @@
       "peakDoyBase": 274,
       "weather": {
         "nightLowF": 28,
-        "dayHighF": 40,
-        "diurnalSwingF": 12,
-        "sunnyPct": 59,
-        "moistureIdx": 0.66,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 40\u00b0F (\u0394T 12\u00b0F) \u00b7 59% Sun"
+        "dayHighF": 39,
+        "diurnalSwingF": 11,
+        "sunnyPct": 57,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 39\u00b0F (\u0394T 11\u00b0F) \u00b7 57% Sun"
       }
     },
     {
@@ -999,12 +999,12 @@
       "elevFt": 1650,
       "peakDoyBase": 274,
       "weather": {
-        "nightLowF": 27,
-        "dayHighF": 38,
-        "diurnalSwingF": 11,
-        "sunnyPct": 53,
-        "moistureIdx": 0.7,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 27\u00b0F / Day 38\u00b0F (\u0394T 11\u00b0F) \u00b7 53% Sun"
+        "nightLowF": 28,
+        "dayHighF": 37,
+        "diurnalSwingF": 9,
+        "sunnyPct": 54,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 37\u00b0F (\u0394T 9\u00b0F) \u00b7 54% Sun"
       }
     },
     {
@@ -1019,9 +1019,9 @@
         "nightLowF": 42,
         "dayHighF": 51,
         "diurnalSwingF": 9,
-        "sunnyPct": 73,
+        "sunnyPct": 66,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 51\u00b0F (\u0394T 9\u00b0F) \u00b7 73% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 51\u00b0F (\u0394T 9\u00b0F) \u00b7 66% Sun"
       }
     },
     {
@@ -1034,11 +1034,11 @@
       "peakDoyBase": 293,
       "weather": {
         "nightLowF": 35,
-        "dayHighF": 49,
-        "diurnalSwingF": 14,
-        "sunnyPct": 72,
+        "dayHighF": 50,
+        "diurnalSwingF": 15,
+        "sunnyPct": 64,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 49\u00b0F (\u0394T 14\u00b0F) \u00b7 72% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 35\u00b0F / Day 50\u00b0F (\u0394T 15\u00b0F) \u00b7 64% Sun"
       }
     },
     {
@@ -1053,9 +1053,9 @@
         "nightLowF": 31,
         "dayHighF": 41,
         "diurnalSwingF": 10,
-        "sunnyPct": 58,
+        "sunnyPct": 53,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 41\u00b0F (\u0394T 10\u00b0F) \u00b7 58% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 41\u00b0F (\u0394T 10\u00b0F) \u00b7 53% Sun"
       }
     },
     {
@@ -1068,11 +1068,11 @@
       "peakDoyBase": 291,
       "weather": {
         "nightLowF": 34,
-        "dayHighF": 49,
-        "diurnalSwingF": 15,
-        "sunnyPct": 67,
+        "dayHighF": 50,
+        "diurnalSwingF": 16,
+        "sunnyPct": 60,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 34\u00b0F / Day 49\u00b0F (\u0394T 15\u00b0F) \u00b7 67% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 34\u00b0F / Day 50\u00b0F (\u0394T 16\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -1087,9 +1087,9 @@
         "nightLowF": 39,
         "dayHighF": 53,
         "diurnalSwingF": 14,
-        "sunnyPct": 63,
-        "moistureIdx": 1.07,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 53\u00b0F (\u0394T 14\u00b0F) \u00b7 63% Sun"
+        "sunnyPct": 67,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 53\u00b0F (\u0394T 14\u00b0F) \u00b7 67% Sun"
       }
     },
     {
@@ -1101,12 +1101,12 @@
       "elevFt": 1890,
       "peakDoyBase": 285,
       "weather": {
-        "nightLowF": 32,
-        "dayHighF": 44,
+        "nightLowF": 33,
+        "dayHighF": 45,
         "diurnalSwingF": 12,
-        "sunnyPct": 57,
+        "sunnyPct": 64,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 32\u00b0F / Day 44\u00b0F (\u0394T 12\u00b0F) \u00b7 57% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 45\u00b0F (\u0394T 12\u00b0F) \u00b7 64% Sun"
       }
     },
     {
@@ -1116,14 +1116,14 @@
       "lat": 39.58,
       "lon": -78.85,
       "elevFt": 2280,
-      "peakDoyBase": 292,
+      "peakDoyBase": 291,
       "weather": {
-        "nightLowF": 40,
-        "dayHighF": 54,
-        "diurnalSwingF": 14,
-        "sunnyPct": 59,
+        "nightLowF": 39,
+        "dayHighF": 55,
+        "diurnalSwingF": 16,
+        "sunnyPct": 72,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 40\u00b0F / Day 54\u00b0F (\u0394T 14\u00b0F) \u00b7 59% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 55\u00b0F (\u0394T 16\u00b0F) \u00b7 72% Sun"
       }
     },
     {
@@ -1138,9 +1138,9 @@
         "nightLowF": 42,
         "dayHighF": 56,
         "diurnalSwingF": 14,
-        "sunnyPct": 72,
+        "sunnyPct": 67,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 56\u00b0F (\u0394T 14\u00b0F) \u00b7 72% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 56\u00b0F (\u0394T 14\u00b0F) \u00b7 67% Sun"
       }
     },
     {
@@ -1153,11 +1153,11 @@
       "peakDoyBase": 295,
       "weather": {
         "nightLowF": 42,
-        "dayHighF": 56,
-        "diurnalSwingF": 14,
-        "sunnyPct": 62,
+        "dayHighF": 57,
+        "diurnalSwingF": 15,
+        "sunnyPct": 67,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 56\u00b0F (\u0394T 14\u00b0F) \u00b7 62% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 57\u00b0F (\u0394T 15\u00b0F) \u00b7 67% Sun"
       }
     },
     {
@@ -1169,12 +1169,12 @@
       "elevFt": 4450,
       "peakDoyBase": 285,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 43,
-        "diurnalSwingF": 14,
-        "sunnyPct": 67,
+        "nightLowF": 30,
+        "dayHighF": 45,
+        "diurnalSwingF": 15,
+        "sunnyPct": 63,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 43\u00b0F (\u0394T 14\u00b0F) \u00b7 67% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 30\u00b0F / Day 45\u00b0F (\u0394T 15\u00b0F) \u00b7 63% Sun"
       }
     },
     {
@@ -1187,11 +1187,11 @@
       "peakDoyBase": 305,
       "weather": {
         "nightLowF": 42,
-        "dayHighF": 56,
-        "diurnalSwingF": 14,
-        "sunnyPct": 74,
+        "dayHighF": 57,
+        "diurnalSwingF": 15,
+        "sunnyPct": 71,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 56\u00b0F (\u0394T 14\u00b0F) \u00b7 74% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 57\u00b0F (\u0394T 15\u00b0F) \u00b7 71% Sun"
       }
     },
     {
@@ -1203,12 +1203,12 @@
       "elevFt": 3850,
       "peakDoyBase": 296,
       "weather": {
-        "nightLowF": 37,
-        "dayHighF": 50,
+        "nightLowF": 39,
+        "dayHighF": 52,
         "diurnalSwingF": 13,
-        "sunnyPct": 68,
+        "sunnyPct": 63,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 37\u00b0F / Day 50\u00b0F (\u0394T 13\u00b0F) \u00b7 68% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 52\u00b0F (\u0394T 13\u00b0F) \u00b7 63% Sun"
       }
     },
     {
@@ -1218,14 +1218,14 @@
       "lat": 35.42,
       "lon": -80.05,
       "elevFt": 740,
-      "peakDoyBase": 310,
+      "peakDoyBase": 311,
       "weather": {
-        "nightLowF": 44,
-        "dayHighF": 59,
-        "diurnalSwingF": 15,
-        "sunnyPct": 68,
+        "nightLowF": 46,
+        "dayHighF": 62,
+        "diurnalSwingF": 16,
+        "sunnyPct": 71,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 44\u00b0F / Day 59\u00b0F (\u0394T 15\u00b0F) \u00b7 68% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 46\u00b0F / Day 62\u00b0F (\u0394T 16\u00b0F) \u00b7 71% Sun"
       }
     },
     {
@@ -1237,12 +1237,12 @@
       "elevFt": 2250,
       "peakDoyBase": 307,
       "weather": {
-        "nightLowF": 43,
-        "dayHighF": 57,
-        "diurnalSwingF": 14,
-        "sunnyPct": 64,
+        "nightLowF": 44,
+        "dayHighF": 59,
+        "diurnalSwingF": 15,
+        "sunnyPct": 63,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 57\u00b0F (\u0394T 14\u00b0F) \u00b7 64% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 44\u00b0F / Day 59\u00b0F (\u0394T 15\u00b0F) \u00b7 63% Sun"
       }
     },
     {
@@ -1254,12 +1254,12 @@
       "elevFt": 1150,
       "peakDoyBase": 318,
       "weather": {
-        "nightLowF": 46,
-        "dayHighF": 64,
+        "nightLowF": 48,
+        "dayHighF": 66,
         "diurnalSwingF": 18,
-        "sunnyPct": 76,
+        "sunnyPct": 68,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 46\u00b0F / Day 64\u00b0F (\u0394T 18\u00b0F) \u00b7 76% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 48\u00b0F / Day 66\u00b0F (\u0394T 18\u00b0F) \u00b7 68% Sun"
       }
     },
     {
@@ -1269,14 +1269,14 @@
       "lat": 30.57,
       "lon": -84.95,
       "elevFt": 250,
-      "peakDoyBase": 327,
+      "peakDoyBase": 329,
       "weather": {
-        "nightLowF": 53,
-        "dayHighF": 73,
-        "diurnalSwingF": 20,
-        "sunnyPct": 84,
-        "moistureIdx": 0.9,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 53\u00b0F / Day 73\u00b0F (\u0394T 20\u00b0F) \u00b7 84% Sun"
+        "nightLowF": 59,
+        "dayHighF": 76,
+        "diurnalSwingF": 17,
+        "sunnyPct": 86,
+        "moistureIdx": 0.63,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 59\u00b0F / Day 76\u00b0F (\u0394T 17\u00b0F) \u00b7 86% Sun"
       }
     },
     {
@@ -1286,14 +1286,14 @@
       "lat": 33.49,
       "lon": -85.81,
       "elevFt": 2350,
-      "peakDoyBase": 310,
+      "peakDoyBase": 311,
       "weather": {
-        "nightLowF": 41,
-        "dayHighF": 58,
-        "diurnalSwingF": 17,
-        "sunnyPct": 74,
+        "nightLowF": 43,
+        "dayHighF": 61,
+        "diurnalSwingF": 18,
+        "sunnyPct": 68,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 58\u00b0F (\u0394T 17\u00b0F) \u00b7 74% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 61\u00b0F (\u0394T 18\u00b0F) \u00b7 68% Sun"
       }
     },
     {
@@ -1303,14 +1303,14 @@
       "lat": 34.6,
       "lon": -88.18,
       "elevFt": 590,
-      "peakDoyBase": 314,
+      "peakDoyBase": 316,
       "weather": {
-        "nightLowF": 45,
-        "dayHighF": 62,
-        "diurnalSwingF": 17,
-        "sunnyPct": 72,
+        "nightLowF": 48,
+        "dayHighF": 64,
+        "diurnalSwingF": 16,
+        "sunnyPct": 64,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 62\u00b0F (\u0394T 17\u00b0F) \u00b7 72% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 48\u00b0F / Day 64\u00b0F (\u0394T 16\u00b0F) \u00b7 64% Sun"
       }
     },
     {
@@ -1320,14 +1320,14 @@
       "lat": 35.66,
       "lon": -85.35,
       "elevFt": 1920,
-      "peakDoyBase": 301,
+      "peakDoyBase": 302,
       "weather": {
-        "nightLowF": 42,
-        "dayHighF": 55,
-        "diurnalSwingF": 13,
-        "sunnyPct": 63,
+        "nightLowF": 44,
+        "dayHighF": 58,
+        "diurnalSwingF": 14,
+        "sunnyPct": 62,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 42\u00b0F / Day 55\u00b0F (\u0394T 13\u00b0F) \u00b7 63% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 44\u00b0F / Day 58\u00b0F (\u0394T 14\u00b0F) \u00b7 62% Sun"
       }
     },
     {
@@ -1337,14 +1337,14 @@
       "lat": 36.39,
       "lon": -89.38,
       "elevFt": 320,
-      "peakDoyBase": 312,
+      "peakDoyBase": 314,
       "weather": {
-        "nightLowF": 45,
-        "dayHighF": 59,
-        "diurnalSwingF": 14,
-        "sunnyPct": 64,
+        "nightLowF": 48,
+        "dayHighF": 61,
+        "diurnalSwingF": 13,
+        "sunnyPct": 60,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 59\u00b0F (\u0394T 14\u00b0F) \u00b7 64% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 48\u00b0F / Day 61\u00b0F (\u0394T 13\u00b0F) \u00b7 60% Sun"
       }
     },
     {
@@ -1357,11 +1357,11 @@
       "peakDoyBase": 305,
       "weather": {
         "nightLowF": 45,
-        "dayHighF": 59,
-        "diurnalSwingF": 14,
-        "sunnyPct": 65,
+        "dayHighF": 60,
+        "diurnalSwingF": 15,
+        "sunnyPct": 59,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 59\u00b0F (\u0394T 14\u00b0F) \u00b7 65% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 45\u00b0F / Day 60\u00b0F (\u0394T 15\u00b0F) \u00b7 59% Sun"
       }
     },
     {
@@ -1373,12 +1373,12 @@
       "elevFt": 1180,
       "peakDoyBase": 291,
       "weather": {
-        "nightLowF": 38,
+        "nightLowF": 37,
         "dayHighF": 51,
-        "diurnalSwingF": 13,
-        "sunnyPct": 70,
+        "diurnalSwingF": 14,
+        "sunnyPct": 57,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 38\u00b0F / Day 51\u00b0F (\u0394T 13\u00b0F) \u00b7 70% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 37\u00b0F / Day 51\u00b0F (\u0394T 14\u00b0F) \u00b7 57% Sun"
       }
     },
     {
@@ -1390,12 +1390,12 @@
       "elevFt": 690,
       "peakDoyBase": 296,
       "weather": {
-        "nightLowF": 41,
+        "nightLowF": 40,
         "dayHighF": 53,
-        "diurnalSwingF": 12,
-        "sunnyPct": 61,
+        "diurnalSwingF": 13,
+        "sunnyPct": 58,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 53\u00b0F (\u0394T 12\u00b0F) \u00b7 61% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 40\u00b0F / Day 53\u00b0F (\u0394T 13\u00b0F) \u00b7 58% Sun"
       }
     },
     {
@@ -1407,12 +1407,12 @@
       "elevFt": 680,
       "peakDoyBase": 292,
       "weather": {
-        "nightLowF": 38,
-        "dayHighF": 52,
-        "diurnalSwingF": 14,
-        "sunnyPct": 66,
-        "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 38\u00b0F / Day 52\u00b0F (\u0394T 14\u00b0F) \u00b7 66% Sun"
+        "nightLowF": 39,
+        "dayHighF": 51,
+        "diurnalSwingF": 12,
+        "sunnyPct": 50,
+        "moistureIdx": 0.91,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 39\u00b0F / Day 51\u00b0F (\u0394T 12\u00b0F) \u00b7 50% Sun"
       }
     },
     {
@@ -1425,11 +1425,11 @@
       "peakDoyBase": 279,
       "weather": {
         "nightLowF": 33,
-        "dayHighF": 42,
-        "diurnalSwingF": 9,
-        "sunnyPct": 51,
-        "moistureIdx": 0.49,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 42\u00b0F (\u0394T 9\u00b0F) \u00b7 51% Sun"
+        "dayHighF": 40,
+        "diurnalSwingF": 7,
+        "sunnyPct": 65,
+        "moistureIdx": 0.19,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 40\u00b0F (\u0394T 7\u00b0F) \u00b7 65% Sun"
       }
     },
     {
@@ -1441,12 +1441,12 @@
       "elevFt": 1250,
       "peakDoyBase": 285,
       "weather": {
-        "nightLowF": 33,
-        "dayHighF": 47,
+        "nightLowF": 31,
+        "dayHighF": 45,
         "diurnalSwingF": 14,
-        "sunnyPct": 75,
-        "moistureIdx": 0.59,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 47\u00b0F (\u0394T 14\u00b0F) \u00b7 75% Sun"
+        "sunnyPct": 66,
+        "moistureIdx": 0.95,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 45\u00b0F (\u0394T 14\u00b0F) \u00b7 66% Sun"
       }
     },
     {
@@ -1456,14 +1456,14 @@
       "lat": 47.21,
       "lon": -95.21,
       "elevFt": 1475,
-      "peakDoyBase": 272,
+      "peakDoyBase": 271,
       "weather": {
-        "nightLowF": 28,
+        "nightLowF": 27,
         "dayHighF": 36,
-        "diurnalSwingF": 8,
-        "sunnyPct": 63,
-        "moistureIdx": -0.07,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 36\u00b0F (\u0394T 8\u00b0F) \u00b7 63% Sun"
+        "diurnalSwingF": 9,
+        "sunnyPct": 75,
+        "moistureIdx": -0.19,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 27\u00b0F / Day 36\u00b0F (\u0394T 9\u00b0F) \u00b7 75% Sun"
       }
     },
     {
@@ -1475,12 +1475,12 @@
       "elevFt": 980,
       "peakDoyBase": 284,
       "weather": {
-        "nightLowF": 32,
-        "dayHighF": 47,
-        "diurnalSwingF": 15,
-        "sunnyPct": 66,
-        "moistureIdx": 1.14,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 32\u00b0F / Day 47\u00b0F (\u0394T 15\u00b0F) \u00b7 66% Sun"
+        "nightLowF": 31,
+        "dayHighF": 45,
+        "diurnalSwingF": 14,
+        "sunnyPct": 73,
+        "moistureIdx": 0.49,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 31\u00b0F / Day 45\u00b0F (\u0394T 14\u00b0F) \u00b7 73% Sun"
       }
     },
     {
@@ -1495,9 +1495,9 @@
         "nightLowF": 37,
         "dayHighF": 50,
         "diurnalSwingF": 13,
-        "sunnyPct": 80,
-        "moistureIdx": 0.9,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 37\u00b0F / Day 50\u00b0F (\u0394T 13\u00b0F) \u00b7 80% Sun"
+        "sunnyPct": 71,
+        "moistureIdx": 0.79,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 37\u00b0F / Day 50\u00b0F (\u0394T 13\u00b0F) \u00b7 71% Sun"
       }
     },
     {
@@ -1507,14 +1507,14 @@
       "lat": 38.7,
       "lon": -91.44,
       "elevFt": 860,
-      "peakDoyBase": 299,
+      "peakDoyBase": 300,
       "weather": {
-        "nightLowF": 41,
-        "dayHighF": 56,
-        "diurnalSwingF": 15,
-        "sunnyPct": 64,
+        "nightLowF": 43,
+        "dayHighF": 57,
+        "diurnalSwingF": 14,
+        "sunnyPct": 54,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 41\u00b0F / Day 56\u00b0F (\u0394T 15\u00b0F) \u00b7 64% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 57\u00b0F (\u0394T 14\u00b0F) \u00b7 54% Sun"
       }
     },
     {
@@ -1524,14 +1524,14 @@
       "lat": 35.17,
       "lon": -93.64,
       "elevFt": 2650,
-      "peakDoyBase": 304,
+      "peakDoyBase": 305,
       "weather": {
-        "nightLowF": 37,
-        "dayHighF": 57,
-        "diurnalSwingF": 20,
-        "sunnyPct": 69,
+        "nightLowF": 40,
+        "dayHighF": 59,
+        "diurnalSwingF": 19,
+        "sunnyPct": 78,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 37\u00b0F / Day 57\u00b0F (\u0394T 20\u00b0F) \u00b7 69% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 40\u00b0F / Day 59\u00b0F (\u0394T 19\u00b0F) \u00b7 78% Sun"
       }
     },
     {
@@ -1541,14 +1541,14 @@
       "lat": 33.05,
       "lon": -94.72,
       "elevFt": 460,
-      "peakDoyBase": 320,
+      "peakDoyBase": 321,
       "weather": {
-        "nightLowF": 46,
-        "dayHighF": 66,
+        "nightLowF": 50,
+        "dayHighF": 70,
         "diurnalSwingF": 20,
-        "sunnyPct": 81,
+        "sunnyPct": 88,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 46\u00b0F / Day 66\u00b0F (\u0394T 20\u00b0F) \u00b7 81% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 50\u00b0F / Day 70\u00b0F (\u0394T 20\u00b0F) \u00b7 88% Sun"
       }
     },
     {
@@ -1564,7 +1564,7 @@
         "dayHighF": 57,
         "diurnalSwingF": 14,
         "sunnyPct": 92,
-        "moistureIdx": -0.11,
+        "moistureIdx": 0.09,
         "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 43\u00b0F / Day 57\u00b0F (\u0394T 14\u00b0F) \u00b7 92% Sun"
       }
     },
@@ -1575,14 +1575,14 @@
       "lat": 40.52,
       "lon": -106.78,
       "elevFt": 8850,
-      "peakDoyBase": 262,
+      "peakDoyBase": 261,
       "weather": {
-        "nightLowF": 17,
+        "nightLowF": 15,
         "dayHighF": 32,
-        "diurnalSwingF": 15,
-        "sunnyPct": 76,
-        "moistureIdx": 0.68,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 17\u00b0F / Day 32\u00b0F (\u0394T 15\u00b0F) \u00b7 76% Sun"
+        "diurnalSwingF": 17,
+        "sunnyPct": 80,
+        "moistureIdx": 0.93,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 15\u00b0F / Day 32\u00b0F (\u0394T 17\u00b0F) \u00b7 80% Sun"
       }
     },
     {
@@ -1594,12 +1594,12 @@
       "elevFt": 9200,
       "peakDoyBase": 269,
       "weather": {
-        "nightLowF": 15,
+        "nightLowF": 16,
         "dayHighF": 30,
-        "diurnalSwingF": 15,
+        "diurnalSwingF": 14,
         "sunnyPct": 87,
-        "moistureIdx": 0.13,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 15\u00b0F / Day 30\u00b0F (\u0394T 15\u00b0F) \u00b7 87% Sun"
+        "moistureIdx": 0.01,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 16\u00b0F / Day 30\u00b0F (\u0394T 14\u00b0F) \u00b7 87% Sun"
       }
     },
     {
@@ -1609,14 +1609,14 @@
       "lat": 44.32,
       "lon": -107.25,
       "elevFt": 7600,
-      "peakDoyBase": 262,
+      "peakDoyBase": 261,
       "weather": {
-        "nightLowF": 8,
-        "dayHighF": 25,
+        "nightLowF": 7,
+        "dayHighF": 24,
         "diurnalSwingF": 17,
-        "sunnyPct": 76,
-        "moistureIdx": 1.0,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 8\u00b0F / Day 25\u00b0F (\u0394T 17\u00b0F) \u00b7 76% Sun"
+        "sunnyPct": 78,
+        "moistureIdx": 0.65,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 7\u00b0F / Day 24\u00b0F (\u0394T 17\u00b0F) \u00b7 78% Sun"
       }
     },
     {
@@ -1629,11 +1629,11 @@
       "peakDoyBase": 279,
       "weather": {
         "nightLowF": 26,
-        "dayHighF": 43,
-        "diurnalSwingF": 17,
-        "sunnyPct": 90,
-        "moistureIdx": 0.72,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 43\u00b0F (\u0394T 17\u00b0F) \u00b7 90% Sun"
+        "dayHighF": 40,
+        "diurnalSwingF": 14,
+        "sunnyPct": 81,
+        "moistureIdx": 1.2,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 40\u00b0F (\u0394T 14\u00b0F) \u00b7 81% Sun"
       }
     },
     {
@@ -1645,12 +1645,12 @@
       "elevFt": 8650,
       "peakDoyBase": 288,
       "weather": {
-        "nightLowF": 29,
-        "dayHighF": 44,
-        "diurnalSwingF": 15,
-        "sunnyPct": 89,
-        "moistureIdx": 0.12,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 29\u00b0F / Day 44\u00b0F (\u0394T 15\u00b0F) \u00b7 89% Sun"
+        "nightLowF": 30,
+        "dayHighF": 43,
+        "diurnalSwingF": 13,
+        "sunnyPct": 84,
+        "moistureIdx": 0.64,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 30\u00b0F / Day 43\u00b0F (\u0394T 13\u00b0F) \u00b7 84% Sun"
       }
     },
     {
@@ -1662,12 +1662,12 @@
       "elevFt": 8350,
       "peakDoyBase": 282,
       "weather": {
-        "nightLowF": 27,
-        "dayHighF": 46,
-        "diurnalSwingF": 19,
-        "sunnyPct": 89,
-        "moistureIdx": 0.68,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 27\u00b0F / Day 46\u00b0F (\u0394T 19\u00b0F) \u00b7 89% Sun"
+        "nightLowF": 28,
+        "dayHighF": 43,
+        "diurnalSwingF": 15,
+        "sunnyPct": 84,
+        "moistureIdx": 0.75,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 28\u00b0F / Day 43\u00b0F (\u0394T 15\u00b0F) \u00b7 84% Sun"
       }
     },
     {
@@ -1680,11 +1680,11 @@
       "peakDoyBase": 269,
       "weather": {
         "nightLowF": 24,
-        "dayHighF": 37,
-        "diurnalSwingF": 13,
-        "sunnyPct": 85,
-        "moistureIdx": 0.51,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 24\u00b0F / Day 37\u00b0F (\u0394T 13\u00b0F) \u00b7 85% Sun"
+        "dayHighF": 35,
+        "diurnalSwingF": 11,
+        "sunnyPct": 78,
+        "moistureIdx": 0.72,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 24\u00b0F / Day 35\u00b0F (\u0394T 11\u00b0F) \u00b7 78% Sun"
       }
     },
     {
@@ -1694,14 +1694,14 @@
       "lat": 40.62,
       "lon": -115.38,
       "elevFt": 8200,
-      "peakDoyBase": 271,
+      "peakDoyBase": 272,
       "weather": {
-        "nightLowF": 15,
-        "dayHighF": 26,
-        "diurnalSwingF": 11,
-        "sunnyPct": 70,
+        "nightLowF": 18,
+        "dayHighF": 27,
+        "diurnalSwingF": 9,
+        "sunnyPct": 71,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 15\u00b0F / Day 26\u00b0F (\u0394T 11\u00b0F) \u00b7 70% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 18\u00b0F / Day 27\u00b0F (\u0394T 9\u00b0F) \u00b7 71% Sun"
       }
     },
     {
@@ -1711,14 +1711,14 @@
       "lat": 38.78,
       "lon": -119.93,
       "elevFt": 7150,
-      "peakDoyBase": 280,
+      "peakDoyBase": 281,
       "weather": {
-        "nightLowF": 25,
+        "nightLowF": 26,
         "dayHighF": 39,
-        "diurnalSwingF": 14,
-        "sunnyPct": 71,
+        "diurnalSwingF": 13,
+        "sunnyPct": 70,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 25\u00b0F / Day 39\u00b0F (\u0394T 14\u00b0F) \u00b7 71% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 39\u00b0F (\u0394T 13\u00b0F) \u00b7 70% Sun"
       }
     },
     {
@@ -1728,14 +1728,14 @@
       "lat": 38.5,
       "lon": -122.47,
       "elevFt": 850,
-      "peakDoyBase": 313,
+      "peakDoyBase": 312,
       "weather": {
-        "nightLowF": 49,
-        "dayHighF": 60,
-        "diurnalSwingF": 11,
-        "sunnyPct": 53,
+        "nightLowF": 48,
+        "dayHighF": 61,
+        "diurnalSwingF": 13,
+        "sunnyPct": 73,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 49\u00b0F / Day 60\u00b0F (\u0394T 11\u00b0F) \u00b7 53% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 48\u00b0F / Day 61\u00b0F (\u0394T 13\u00b0F) \u00b7 73% Sun"
       }
     },
     {
@@ -1745,14 +1745,14 @@
       "lat": 44.18,
       "lon": -122.05,
       "elevFt": 2950,
-      "peakDoyBase": 292,
+      "peakDoyBase": 291,
       "weather": {
-        "nightLowF": 37,
+        "nightLowF": 36,
         "dayHighF": 46,
-        "diurnalSwingF": 9,
-        "sunnyPct": 38,
+        "diurnalSwingF": 10,
+        "sunnyPct": 47,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 37\u00b0F / Day 46\u00b0F (\u0394T 9\u00b0F) \u00b7 38% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 36\u00b0F / Day 46\u00b0F (\u0394T 10\u00b0F) \u00b7 47% Sun"
       }
     },
     {
@@ -1764,12 +1764,12 @@
       "elevFt": 4850,
       "peakDoyBase": 282,
       "weather": {
-        "nightLowF": 25,
+        "nightLowF": 26,
         "dayHighF": 37,
-        "diurnalSwingF": 12,
-        "sunnyPct": 65,
+        "diurnalSwingF": 11,
+        "sunnyPct": 76,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 25\u00b0F / Day 37\u00b0F (\u0394T 12\u00b0F) \u00b7 65% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 26\u00b0F / Day 37\u00b0F (\u0394T 11\u00b0F) \u00b7 76% Sun"
       }
     },
     {
@@ -1781,12 +1781,12 @@
       "elevFt": 3400,
       "peakDoyBase": 282,
       "weather": {
-        "nightLowF": 33,
-        "dayHighF": 39,
+        "nightLowF": 32,
+        "dayHighF": 38,
         "diurnalSwingF": 6,
-        "sunnyPct": 28,
+        "sunnyPct": 31,
         "moistureIdx": 1.2,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 33\u00b0F / Day 39\u00b0F (\u0394T 6\u00b0F) \u00b7 28% Sun"
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 32\u00b0F / Day 38\u00b0F (\u0394T 6\u00b0F) \u00b7 31% Sun"
       }
     },
     {
@@ -1798,12 +1798,12 @@
       "elevFt": 6150,
       "peakDoyBase": 266,
       "weather": {
-        "nightLowF": 18,
+        "nightLowF": 17,
         "dayHighF": 31,
-        "diurnalSwingF": 13,
-        "sunnyPct": 73,
-        "moistureIdx": 0.49,
-        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 18\u00b0F / Day 31\u00b0F (\u0394T 13\u00b0F) \u00b7 73% Sun"
+        "diurnalSwingF": 14,
+        "sunnyPct": 76,
+        "moistureIdx": 0.62,
+        "microclimateLabel": "Live Open-Meteo / NOAA GFS Sync \u00b7 Night 17\u00b0F / Day 31\u00b0F (\u0394T 14\u00b0F) \u00b7 76% Sun"
       }
     }
   ]
